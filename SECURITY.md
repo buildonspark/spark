@@ -1,25 +1,27 @@
 # Security Policy
 
-## Program status: between platforms
+## Reporting a vulnerability
 
-Our HackerOne program is retired. The replacement is being stood up on Intigriti and should open
-within two weeks.
+Our [Intigriti bug bounty program](https://app.intigriti.com/programs/lightspark/lightsparkpublicbugbounty/detail)
+is open. **Submit all vulnerability reports through Intigriti.**
 
-Informational, low, and medium findings: hold them and submit through Intigriti when it opens.
+If you are having problems with Intigriti and cannot submit a report there for any reason,
+you may email an **encrypted** report to <security@lightspark.com> using the instructions below.
+This exception applies only to **critical vulnerabilities that can cause users to lose funds**.
 
-If you feel your finding is urgent or critical in nature and cannot wait, please email
-<security@lightspark.com>, following the instructions below.
+**After December 15, 2026, reports submitted by email instead of through Intigriti are
+ineligible for a bug bounty payout unless they meet this exception.**
 
-## Reporting an urgent or critical vulnerability
+## Sending an encrypted report by email
 
-Send the report to <security@lightspark.com>. Keep the vulnerability out of the subject line:
+Keep vulnerability details out of the subject line. Use:
 
 ```
-Critical Security report - <Github UserName>
+Critical Security report - <GitHub username>
 ```
 
-Encrypt the body to our PGP key (below). Fill in this template as the plaintext, then encrypt
-the whole thing:
+Fill in this template, then encrypt the entire report and any attachments with our
+[PGP key](#our-pgp-key). Never send vulnerability details in plaintext.
 
 ```
 Reporter:            <name or handle, and how you want to be credited>
@@ -46,58 +48,98 @@ Disclosure:
   <any deadline you intend to hold us to, and whether you've told anyone else>
 ```
 
-If you cannot get PGP working, send us a message without disclosing the vulnerability and we
-will reach out to you.
-
 ## Our PGP key
 
-This key is temporary and expires **2026-09-10**. It covers the gap until the Intigriti program
-opens. Once Intigriti is live, submit there. We will publish a long-lived key and retire this
-one.
+The RSA-4096 key for <security@lightspark.com> expires on **December 31, 2027 at 23:59:59 UTC**.
 
 Fingerprint:
 
 ```
-07D0 8C7D 0644 6E55 8207  A88C 308E 95C5 B800 6A38
+639D 39B0 69F8 C0A2 FB2D  CD3E C63C 7AB0 E7C6 6F92
 ```
-
-The key it belongs to:
 
 ```
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 
-mDMEanuy2hYJKwYBBAHaRw8BAQdAj5voTTiAYhmyGmp1T9jpCIr0jS7rqbxj7oAL
-HcI2i5W0PkxpZ2h0c3BhcmsgU2VjdXJpdHkgKFRyYW5zaXRvcnkgS2V5KSA8U2Vj
-dXJpdHlATGlnaHRzcGFyay5jb20+iJYEExYKAD4CGwMFCwkIBwIGFQoJCAsCBBYC
-AwECHgECF4AWIQQH0Ix9BkRuVYIHqIwwjpXFuABqOAUCanuzQAUJACeNZgAKCRAw
-jpXFuABqONnLAQD5W5cyCtx8uj9jNYa969QGZeYnJGKD6BPjhrFYuKLPlQEA9OKm
-XJ6V+Z/ppe3pA/O5t7TPQ98gpi7WziQOEbOhsA64OARqe7LaEgorBgEEAZdVAQUB
-AQdAtygXj2ybRiEMQA1bCRag2Tk8jJcO2G3kOYpBsFnJjGwDAQgHiH4EGBYKACYC
-GwwWIQQH0Ix9BkRuVYIHqIwwjpXFuABqOAUCanuzWwUJACeNgQAKCRAwjpXFuABq
-OK3DAQCe+xNAAENGa2hUY9zfm4ecswleYJh/kyAfSZia1gtBvgD/S8JiQfrllCgw
-rtDrIOaRB0vm7e9PqxtZm0ZTgAPLGAw=
-=BSsI
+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
+VpgR9c71KmTYaWHQnWzfQdLq/9n0
+=rKLP
 -----END PGP PUBLIC KEY BLOCK-----
 ```
 
-Save that block to `lightspark-security.asc`, then:
+Save the public key block as `lightspark-security.asc`. Check that the fingerprint matches
+before importing the key:
+
+```bash
+gpg --show-keys --fingerprint lightspark-security.asc
+```
+
+If it matches, encrypt your report using the full fingerprint:
 
 ```bash
 gpg --import lightspark-security.asc
-gpg --encrypt --armor --recipient security@lightspark.com report.txt
+gpg --encrypt --armor --recipient 639D39B069F8C0A2FB2DCD3EC63C7AB0E7C66F92 report.txt
 ```
+
+Send `report.txt.asc`, not `report.txt`. Encrypt each attachment the same way.
 
 ## Out of scope
 
 | Category | Details |
 |---|---|
-| Attacks requiring a malicious signing operator | Spark's trust model assumes at least one honest operator, so attacks that need an operator to misbehave are excluded for now. |
+| Attacks requiring a malicious signing operator or malicious SSP operator | Spark's trust model assumes at least one honest operator, so attacks that need an operator to misbehave are excluded for now. |
 | Denial of service | Do not run anything that could affect the availability of our systems without written authorization from us, request floods included. |
 | Known vulnerable dependencies, without a PoC | Tell us how the vulnerability is reachable and exploitable in our code. A version number from a scanner is not a report. |
 | `support.lightspark.com` and `support@lightspark.com` | Probing them or mailing them about bugs can disqualify you from rewards. |
-| Assets not explicitly in scope | The Intigriti program will carry the current asset list. |
+| Assets not explicitly in scope | See the Intigriti program for the current asset list. |
 
-Intigriti's Core Ineligible Findings will apply to the new program on top of these.
+Intigriti's Core Ineligible Findings also apply.
 
 ## Rules
 
